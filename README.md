@@ -69,12 +69,12 @@ Voir l'en-tête de `ct/netbird.sh` pour toutes les variables.
 
 ### Ouvrir les ports sur une Livebox
 
-`https://192.168.1.1` → **Paramètres avancés → Réseau → NAT/PAT** :
+`https://192.168.1.1` → **Paramètres avancés → Réseau → NAT/PAT**. Choisis **Personnalisé** dans la liste des services, donne un nom en lettres et chiffres seulement (la Livebox refuse les tirets) et laisse **Toutes** dans IP externes autorisées :
 
 | Nom | Port interne | Port externe | Protocole | Appareil |
 |---|---|---|---|---|
-| netbird-https | 443 | 443 | TCP | IP du LXC |
-| netbird-stun | 3478 | 3478 | UDP | IP du LXC |
+| netbirdhttps | 443 | 443 | TCP | IP du LXC |
+| netbirdstun | 3478 | 3478 | UDP | IP du LXC |
 
 * * *
 

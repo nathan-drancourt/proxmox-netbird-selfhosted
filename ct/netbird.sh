@@ -214,11 +214,12 @@ CT_IP=$(pct exec "$CTID" -- hostname -I | awk '{print $1}')
 cat <<EOF
 
   Ouvre maintenant ces ports sur ta box vers ${CT_IP}
-  (Livebox : https://192.168.1.1 → Paramètres avancés → Réseau → NAT/PAT) :
+  (Livebox : https://192.168.1.1 → Paramètres avancés → Réseau → NAT/PAT,
+  service « Personnalisé », nom en lettres et chiffres seulement, IP externes « Toutes ») :
 
     Nom              Port interne   Port externe   Protocole   Appareil
-    netbird-https    443            443            TCP         ${CT_IP}
-    netbird-stun     3478           3478           UDP         ${CT_IP}
+    netbirdhttps     443            443            TCP         ${CT_IP}
+    netbirdstun      3478           3478           UDP         ${CT_IP}
 
   Fixe aussi l'IP ${CT_IP} (Livebox : Réseau → DHCP → baux statiques)
   si le conteneur est en DHCP.
