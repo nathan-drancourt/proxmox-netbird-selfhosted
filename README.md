@@ -8,6 +8,8 @@
 
 # NetBird auto-hébergé : un script qui crée ton serveur VPN dans un LXC Proxmox VE
 
+![Aperçu du projet proxmox-netbird-selfhosted](docs/banner.png)
+
 **Ce script pour Proxmox VE crée un conteneur LXC et y installe un serveur [NetBird](https://netbird.io) complet : management, signal, relay, STUN, tableau de bord et Traefik avec certificat Let's Encrypt. Tu obtiens ton propre réseau privé WireGuard, sans compte cloud et sans les limites de l'offre gratuite (posture checks compris).**
 
 Gratuit. Léger (2 Go de RAM suffisent). Pas besoin d'acheter un domaine : le script utilise `TON-IP.sslip.io` par défaut.
