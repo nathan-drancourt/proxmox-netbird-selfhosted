@@ -191,7 +191,7 @@ create_args=(
   "$CTID" "${TPL_STORAGE}:vztmpl/${TEMPLATE}"
   --hostname "$CT_NAME" --cores "$CORES" --memory "$RAM" --swap 512
   --rootfs "${STORAGE}:${DISK}" --net0 "$NET0"
-  --unprivileged 1 --features nesting=1,keyctl=1 --onboot 1 --ostype debian
+  --unprivileged 1 --features "nesting=1,keyctl=1" --onboot 1 --ostype debian
   --password "$ROOT_PW" --tags "netbird;vpn;docker"
   --description "Serveur NetBird auto-hébergé : https://${NB_DOMAIN} (proxmox-netbird-selfhosted)"
 )
